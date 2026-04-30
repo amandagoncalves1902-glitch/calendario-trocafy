@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calendário Editorial — Trocafy · Maio 2025</title>
+<title>Calendário Editorial — Trocafy · Maio 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -20,6 +20,9 @@
   --verde-light: #DFFAF2;
   --amber: #F59E0B;
   --amber-light: #FEF3C7;
+  --trade: #0EA5E9;
+  --trade-light: #E0F2FE;
+  --trade-mid: #38BDF8;
   --cinza-claro: #DCDCDC;
   --cinza-medio: #AAAAAA;
   --cinza-escuro: #5A5A5A;
@@ -53,569 +56,165 @@ body {
   top: 0;
   z-index: 50;
 }
-
-/* SVG LOGO */
 .logo-svg { height: 28px; width: auto; }
-
-.header-right {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
+.header-right { display: flex; align-items: center; gap: 10px; }
 .hbadge {
-  font-size: 11px;
-  font-weight: 500;
-  padding: 4px 12px;
-  border-radius: 100px;
-  border: 1px solid rgba(255,255,255,0.2);
-  color: rgba(255,255,255,0.7);
-  letter-spacing: 0.3px;
+  font-size: 11px; font-weight: 500; padding: 4px 12px; border-radius: 100px;
+  border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.7); letter-spacing: 0.3px;
 }
-.header-meta {
-  font-size: 12px;
-  font-weight: 300;
-  color: rgba(255,255,255,0.45);
-  letter-spacing: 0.5px;
-}
+.header-meta { font-size: 12px; font-weight: 300; color: rgba(255,255,255,0.45); letter-spacing: 0.5px; }
 
-/* ── HERO BLOCK — Trocafy composition style ── */
-.hero-wrap {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 40px 40px 0;
-}
-
-.hero-composition {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin-bottom: 32px;
-}
-
-/* Asymmetric rounded rectangle — Trocafy's signature shape */
-.shape-block {
-  padding: 32px 36px;
-  position: relative;
-  overflow: hidden;
-}
-.shape-main {
-  background: var(--roxo);
-  border-radius: 80px 80px 80px 0; /* TL TR BR BL */
-  color: white;
-}
-.shape-rosa {
-  background: var(--rosa);
-  border-radius: 0 80px 80px 80px;
-  display: flex;
-  align-items: flex-end;
-  min-height: 180px;
-}
-.hero-eyebrow {
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2.5px;
-  text-transform: uppercase;
-  color: var(--rosa);
-  margin-bottom: 14px;
-}
-.hero-title {
-  font-size: clamp(28px, 4vw, 44px);
-  font-weight: 200;
-  line-height: 1.1;
-  letter-spacing: -1px;
-  color: white;
-  margin-bottom: 12px;
-}
+/* ── HERO ── */
+.hero-wrap { max-width: 1100px; margin: 0 auto; padding: 40px 40px 0; }
+.hero-composition { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 32px; }
+.shape-block { padding: 32px 36px; position: relative; overflow: hidden; }
+.shape-main { background: var(--roxo); border-radius: 80px 80px 80px 0; color: white; }
+.shape-rosa { background: var(--rosa); border-radius: 0 80px 80px 80px; display: flex; align-items: flex-end; min-height: 180px; }
+.hero-eyebrow { font-size: 10px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; color: var(--rosa); margin-bottom: 14px; }
+.hero-title { font-size: clamp(28px,4vw,44px); font-weight: 200; line-height: 1.1; letter-spacing: -1px; color: white; margin-bottom: 12px; }
 .hero-title strong { font-weight: 700; display: block; }
-.hero-desc {
-  font-size: 13px;
-  color: rgba(255,255,255,0.6);
-  font-weight: 300;
-  line-height: 1.7;
-  max-width: 380px;
-}
-.hero-tagline {
-  font-size: clamp(22px, 3.5vw, 36px);
-  font-weight: 200;
-  color: white;
-  line-height: 1.2;
-  letter-spacing: -0.5px;
-}
+.hero-desc { font-size: 13px; color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.7; max-width: 380px; }
+.hero-tagline { font-size: clamp(22px,3.5vw,36px); font-weight: 200; color: white; line-height: 1.2; letter-spacing: -0.5px; }
 
 /* ── STATS ── */
-.stats-row {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 10px;
-  margin-bottom: 32px;
-}
-.stat {
-  background: var(--branco);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 18px 20px;
-  position: relative;
-  overflow: hidden;
-}
-.stat::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0;
-  width: 3px; height: 100%;
-  background: var(--roxo);
-}
-.stat-num {
-  font-size: 30px;
-  font-weight: 700;
-  color: var(--roxo);
-  letter-spacing: -1.5px;
-  line-height: 1;
-  margin-bottom: 4px;
-}
-.stat-lbl {
-  font-size: 11px;
-  color: var(--cinza-escuro);
-  font-weight: 400;
-}
+.stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-bottom: 32px; }
+.stat { background: var(--branco); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; position: relative; overflow: hidden; }
+.stat::before { content:''; position: absolute; top:0; left:0; width:3px; height:100%; background: var(--roxo); }
+.stat-num { font-size: 30px; font-weight: 700; color: var(--roxo); letter-spacing: -1.5px; line-height: 1; margin-bottom: 4px; }
+.stat-lbl { font-size: 11px; color: var(--cinza-escuro); font-weight: 400; }
 
-/* ── CAMPAIGN FILTERS ── */
-.section-wrap {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 0 40px;
-}
-.filters-row {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 24px;
-}
+/* ── FILTERS ── */
+.section-wrap { max-width: 1100px; margin: 0 auto; padding: 0 40px; }
+.filters-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
 .camp-tag {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  padding: 7px 16px;
-  border-radius: 100px;
-  font-size: 12px;
-  font-weight: 500;
-  border: 1.5px solid transparent;
-  cursor: pointer;
-  transition: all 0.15s;
-  user-select: none;
-  letter-spacing: 0.1px;
+  display: flex; align-items: center; gap: 7px; padding: 7px 16px; border-radius: 100px;
+  font-size: 12px; font-weight: 500; border: 1.5px solid transparent; cursor: pointer;
+  transition: all 0.15s; user-select: none; letter-spacing: 0.1px;
 }
 .camp-tag.inactive { opacity: 0.3; }
 .camp-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
-
-.camp-tag-maes { background: var(--rosa-light); color: var(--rosa); border-color: var(--rosa-mid); }
-.camp-tag-nerd { background: var(--roxo-light); color: var(--roxo); border-color: var(--roxo-mid); }
+.camp-tag-maes   { background: var(--rosa-light); color: var(--rosa); border-color: var(--rosa-mid); }
+.camp-tag-nerd   { background: var(--roxo-light); color: var(--roxo); border-color: var(--roxo-mid); }
 .camp-tag-imbativel { background: var(--verde-light); color: var(--verde); border-color: #6EE7C7; }
-.camp-tag-sazonal { background: var(--amber-light); color: #B45309; border-color: #FCD34D; }
-.camp-tag-marca { background: #E0ECFF; color: var(--azul-mid); border-color: #93B5F0; }
+.camp-tag-sazonal   { background: var(--amber-light); color: #B45309; border-color: #FCD34D; }
+.camp-tag-marca  { background: #E0ECFF; color: var(--azul-mid); border-color: #93B5F0; }
+.camp-tag-tradein { background: var(--trade-light); color: var(--trade); border-color: var(--trade-mid); }
 
 /* ── CALENDAR ── */
-.week-header {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 6px;
-  margin-bottom: 6px;
-}
-.wh-cell {
-  text-align: center;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  color: var(--cinza-medio);
-  padding: 6px 0;
-  text-transform: uppercase;
-}
+.week-header { display: grid; grid-template-columns: repeat(7,1fr); gap: 6px; margin-bottom: 6px; }
+.wh-cell { text-align: center; font-size: 10px; font-weight: 600; letter-spacing: 1.5px; color: var(--cinza-medio); padding: 6px 0; text-transform: uppercase; }
 .wh-weekend { color: var(--cinza-claro); }
 
-.cal-grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 6px;
-  margin-bottom: 80px;
-}
+.cal-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 6px; margin-bottom: 80px; }
 
 .day {
-  background: var(--branco);
-  border: 1px solid #E8E2F8;
-  border-radius: var(--radius);
-  min-height: 118px;
-  padding: 10px 10px 28px;
-  position: relative;
-  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
-  overflow: hidden;
+  background: var(--branco); border: 1px solid #E8E2F8; border-radius: var(--radius);
+  min-height: 118px; padding: 10px 10px 28px; position: relative;
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; overflow: hidden;
 }
 .day.empty { background: transparent; border-color: transparent; }
 .day.weekend { background: #FAFAF9; }
 .day.clickable { cursor: pointer; }
-.day.clickable:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 28px rgba(84,0,217,0.1);
-  border-color: var(--roxo-mid);
-}
+.day.clickable:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(84,0,217,0.1); border-color: var(--roxo-mid); }
 
-/* Left accent bar — campaign color */
-.day.camp-maes { border-left: 3px solid var(--rosa); }
-.day.camp-nerd { border-left: 3px solid var(--roxo); }
+.day.camp-maes     { border-left: 3px solid var(--rosa); }
+.day.camp-nerd     { border-left: 3px solid var(--roxo); }
+.day.camp-imbativel { border-left: 3px solid var(--verde); }
+.day.camp-sazonal  { border-left: 3px solid var(--amber); }
+.day.camp-marca    { border-left: 3px solid var(--azul-mid); }
+.day.camp-tradein  { border-left: 3px solid var(--trade); }
 
-.day-num {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--cinza-medio);
-  margin-bottom: 5px;
-}
+.day-num { font-size: 12px; font-weight: 600; color: var(--cinza-medio); margin-bottom: 5px; }
 .day-feriado {
-  font-size: 9px;
-  font-weight: 500;
-  color: #B45309;
-  background: var(--amber-light);
-  border-radius: 4px;
-  padding: 1px 5px;
-  display: inline-block;
-  margin-bottom: 4px;
-  line-height: 1.6;
+  font-size: 9px; font-weight: 500; color: #B45309; background: var(--amber-light);
+  border-radius: 4px; padding: 1px 5px; display: inline-block; margin-bottom: 4px; line-height: 1.6;
 }
 .day-tag {
-  font-size: 9px;
-  font-weight: 700;
-  padding: 2px 6px;
-  border-radius: 4px;
-  display: block;
-  margin-bottom: 4px;
-  line-height: 1.5;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 4px; display: block;
+  margin-bottom: 4px; line-height: 1.5; text-transform: uppercase; letter-spacing: 0.5px;
 }
-.tag-maes { background: var(--rosa-light); color: var(--rosa); }
-.tag-nerd { background: var(--roxo-light); color: var(--roxo); }
+.tag-maes     { background: var(--rosa-light); color: var(--rosa); }
+.tag-nerd     { background: var(--roxo-light); color: var(--roxo); }
 .tag-imbativel { background: var(--verde-light); color: var(--verde); }
-.tag-sazonal { background: var(--amber-light); color: #B45309; }
-.tag-marca { background: #E0ECFF; color: var(--azul-mid); }
+.tag-sazonal  { background: var(--amber-light); color: #B45309; }
+.tag-marca    { background: #E0ECFF; color: var(--azul-mid); }
+.tag-tradein  { background: var(--trade-light); color: var(--trade); }
 
-.day-title {
-  font-size: 10px;
-  font-weight: 400;
-  color: var(--text-body);
-  line-height: 1.4;
-  margin-top: 2px;
-}
-.day-platforms {
-  position: absolute;
-  bottom: 8px;
-  right: 8px;
-  display: flex;
-  gap: 3px;
-}
-.plat {
-  font-size: 8px;
-  font-weight: 700;
-  padding: 2px 5px;
-  border-radius: 3px;
-  letter-spacing: 0.3px;
-}
+.day-title { font-size: 10px; font-weight: 400; color: var(--text-body); line-height: 1.4; margin-top: 2px; }
+.day-platforms { position: absolute; bottom: 8px; right: 8px; display: flex; gap: 3px; }
+.plat { font-size: 8px; font-weight: 700; padding: 2px 5px; border-radius: 3px; letter-spacing: 0.3px; }
 .plat-ig { background: var(--rosa-light); color: var(--rosa); }
 .plat-fb { background: #E0ECFF; color: var(--azul-mid); }
 
 /* ── MODAL ── */
 .overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0,0,10,0.65);
-  backdrop-filter: blur(6px);
-  z-index: 200;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
+  display: none; position: fixed; inset: 0; background: rgba(0,0,10,0.65);
+  backdrop-filter: blur(6px); z-index: 200; align-items: center; justify-content: center; padding: 20px;
 }
 .overlay.open { display: flex; }
-
 .modal {
-  background: var(--branco);
-  border-radius: 24px;
-  width: 100%;
-  max-width: 700px;
-  max-height: 92vh;
-  overflow-y: auto;
-  position: relative;
-  animation: up 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  background: var(--branco); border-radius: 24px; width: 100%; max-width: 700px;
+  max-height: 92vh; overflow-y: auto; position: relative;
+  animation: up 0.2s cubic-bezier(0.34,1.56,0.64,1);
 }
-@keyframes up {
-  from { opacity: 0; transform: translateY(24px) scale(0.97); }
-  to   { opacity: 1; transform: translateY(0) scale(1); }
-}
+@keyframes up { from { opacity:0; transform: translateY(24px) scale(0.97); } to { opacity:1; transform: translateY(0) scale(1); } }
 
-/* Modal hero — uses Trocafy shape composition */
-.modal-hero {
-  padding: 36px 36px 28px;
-  border-bottom: 1px solid #F0EBF8;
-  position: relative;
-}
-.modal-camp-badge {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  padding: 4px 14px;
-  border-radius: 100px;
-  margin-bottom: 16px;
-}
-.modal-date-line {
-  font-size: 12px;
-  color: var(--cinza-escuro);
-  font-weight: 400;
-  margin-bottom: 8px;
-  letter-spacing: 0.2px;
-}
-.modal-title {
-  font-size: 26px;
-  font-weight: 200;
-  letter-spacing: -0.5px;
-  line-height: 1.2;
-  color: var(--azul);
-  margin-bottom: 14px;
-}
+.modal-hero { padding: 36px 36px 28px; border-bottom: 1px solid #F0EBF8; position: relative; }
+.modal-camp-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 14px; border-radius: 100px; margin-bottom: 16px; }
+.modal-date-line { font-size: 12px; color: var(--cinza-escuro); font-weight: 400; margin-bottom: 8px; letter-spacing: 0.2px; }
+.modal-title { font-size: 26px; font-weight: 200; letter-spacing: -0.5px; line-height: 1.2; color: var(--azul); margin-bottom: 14px; }
 .modal-title strong { font-weight: 700; color: var(--roxo); }
 .modal-plats { display: flex; gap: 6px; }
-.modal-plat {
-  font-size: 11px;
-  font-weight: 500;
-  padding: 4px 14px;
-  border-radius: 100px;
-}
+.modal-plat { font-size: 11px; font-weight: 500; padding: 4px 14px; border-radius: 100px; }
 .modal-close {
-  position: absolute;
-  top: 20px;
-  right: 20px;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: #F0EBF8;
-  border: none;
-  cursor: pointer;
-  font-size: 17px;
-  color: var(--cinza-escuro);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.15s;
+  position: absolute; top: 20px; right: 20px; width: 32px; height: 32px; border-radius: 50%;
+  background: #F0EBF8; border: none; cursor: pointer; font-size: 17px; color: var(--cinza-escuro);
+  display: flex; align-items: center; justify-content: center; transition: background 0.15s;
 }
 .modal-close:hover { background: var(--roxo-light); color: var(--roxo); }
-
 .modal-body { padding: 28px 36px 36px; }
-
 .section-label {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--cinza-medio);
-  margin-bottom: 10px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--cinza-medio); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;
 }
-.section-label::after {
-  content: '';
-  flex: 1;
-  height: 1px;
-  background: #F0EBF8;
-}
-
-.briefing-card {
-  background: #FAF9FF;
-  border: 1px solid #F0EBF8;
-  border-radius: var(--radius);
-  padding: 16px 18px;
-  margin-bottom: 20px;
-  font-size: 13px;
-  color: var(--text-body);
-  line-height: 1.75;
-  font-weight: 300;
-}
-
-/* Legenda box — dark bg, Trocafy purple */
-.legenda-box {
-  background: var(--roxo);
-  border-radius: var(--radius);
-  padding: 22px 22px 18px;
-  margin-bottom: 20px;
-  position: relative;
-  overflow: hidden;
-}
-/* Trocafy asymmetric shape decoration */
-.legenda-box::before {
-  content: '';
-  position: absolute;
-  top: -30px; right: -30px;
-  width: 120px; height: 120px;
-  background: rgba(255,64,117,0.2);
-  border-radius: 60px 60px 60px 0;
-}
-.legenda-text {
-  font-size: 14px;
-  line-height: 1.8;
-  color: rgba(255,255,255,0.92);
-  font-weight: 300;
-  white-space: pre-wrap;
-  margin-bottom: 14px;
-  position: relative;
-}
-.legenda-hashtags {
-  font-size: 11px;
-  color: var(--rosa-mid);
-  font-weight: 400;
-  line-height: 2;
-  position: relative;
-}
+.section-label::after { content:''; flex:1; height:1px; background: #F0EBF8; }
+.briefing-card { background: #FAF9FF; border: 1px solid #F0EBF8; border-radius: var(--radius); padding: 16px 18px; margin-bottom: 20px; font-size: 13px; color: var(--text-body); line-height: 1.75; font-weight: 300; }
+.legenda-box { background: var(--roxo); border-radius: var(--radius); padding: 22px 22px 18px; margin-bottom: 20px; position: relative; overflow: hidden; }
+.legenda-box::before { content:''; position: absolute; top:-30px; right:-30px; width:120px; height:120px; background: rgba(255,64,117,0.2); border-radius: 60px 60px 60px 0; }
+.legenda-text { font-size: 14px; line-height: 1.8; color: rgba(255,255,255,0.92); font-weight: 300; white-space: pre-wrap; margin-bottom: 14px; position: relative; }
+.legenda-hashtags { font-size: 11px; color: var(--rosa-mid); font-weight: 400; line-height: 2; position: relative; }
 .copy-btn {
-  background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(255,255,255,0.15);
-  color: rgba(255,255,255,0.7);
-  font-size: 11px;
-  font-weight: 500;
-  padding: 7px 16px;
-  border-radius: 100px;
-  cursor: pointer;
-  margin-top: 14px;
-  transition: all 0.15s;
-  font-family: 'Inter', sans-serif;
-  display: inline-block;
-  position: relative;
-  letter-spacing: 0.3px;
+  background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.7);
+  font-size: 11px; font-weight: 500; padding: 7px 16px; border-radius: 100px; cursor: pointer; margin-top: 14px;
+  transition: all 0.15s; font-family: 'Inter', sans-serif; display: inline-block; position: relative; letter-spacing: 0.3px;
 }
 .copy-btn:hover { background: rgba(255,255,255,0.18); color: #fff; }
 .copy-btn.copied { color: #6EE7C7; border-color: rgba(110,231,199,0.4); }
-
-/* Stories tip — Rosa */
-.stories-tip {
-  background: var(--rosa);
-  border-radius: var(--radius);
-  padding: 16px 20px;
-  margin-bottom: 20px;
-  position: relative;
-  overflow: hidden;
-}
-.stories-tip::after {
-  content: '';
-  position: absolute;
-  bottom: -20px; left: -20px;
-  width: 80px; height: 80px;
-  background: rgba(255,255,255,0.1);
-  border-radius: 0 40px 40px 40px;
-}
-.stories-tip-label {
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  color: rgba(255,255,255,0.6);
-  margin-bottom: 6px;
-}
-.stories-tip-text {
-  font-size: 13px;
-  color: #fff;
-  font-weight: 300;
-  line-height: 1.65;
-}
-
-/* Visual direction */
-.visual-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-.visual-card {
-  background: #FAF9FF;
-  border: 1px solid #F0EBF8;
-  border-radius: var(--radius);
-  padding: 14px 16px;
-}
-.visual-card-title {
-  font-size: 9px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: var(--cinza-medio);
-  margin-bottom: 10px;
-}
+.stories-tip { background: var(--rosa); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 20px; position: relative; overflow: hidden; }
+.stories-tip::after { content:''; position: absolute; bottom:-20px; left:-20px; width:80px; height:80px; background: rgba(255,255,255,0.1); border-radius: 0 40px 40px 40px; }
+.stories-tip-label { font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 6px; }
+.stories-tip-text { font-size: 13px; color: #fff; font-weight: 300; line-height: 1.65; }
+.visual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.visual-card { background: #FAF9FF; border: 1px solid #F0EBF8; border-radius: var(--radius); padding: 14px 16px; }
+.visual-card-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--cinza-medio); margin-bottom: 10px; }
 .palette { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
-.swatch {
-  width: 30px;
-  height: 30px;
-  border-radius: 6px;
-  border: 1px solid rgba(0,0,0,0.06);
-  position: relative;
-  cursor: default;
-}
-.swatch:hover::after {
-  content: attr(data-hex);
-  position: absolute;
-  bottom: -22px;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 9px;
-  background: var(--azul);
-  color: #fff;
-  padding: 2px 5px;
-  border-radius: 4px;
-  white-space: nowrap;
-  z-index: 10;
-  font-family: 'Inter', sans-serif;
-}
+.swatch { width: 30px; height: 30px; border-radius: 6px; border: 1px solid rgba(0,0,0,0.06); position: relative; cursor: default; }
+.swatch:hover::after { content: attr(data-hex); position: absolute; bottom:-22px; left:50%; transform: translateX(-50%); font-size: 9px; background: var(--azul); color:#fff; padding: 2px 5px; border-radius: 4px; white-space: nowrap; z-index:10; font-family:'Inter',sans-serif; }
 .palette-note { font-size: 11px; color: var(--cinza-escuro); font-weight: 300; line-height: 1.5; }
-
-.layout-ref {
-  background: #FAF9FF;
-  border: 1px solid #F0EBF8;
-  border-radius: var(--radius);
-  padding: 16px 18px;
-}
-.layout-tag {
-  display: inline-block;
-  font-size: 10px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 100px;
-  background: var(--roxo-light);
-  color: var(--roxo);
-  margin-bottom: 8px;
-  letter-spacing: 0.2px;
-}
+.layout-ref { background: #FAF9FF; border: 1px solid #F0EBF8; border-radius: var(--radius); padding: 16px 18px; }
+.layout-tag { display: inline-block; font-size: 10px; font-weight: 600; padding: 3px 10px; border-radius: 100px; background: var(--roxo-light); color: var(--roxo); margin-bottom: 8px; letter-spacing: 0.2px; }
 .layout-desc { font-size: 13px; color: var(--text-body); font-weight: 300; line-height: 1.65; }
 .layout-specs { margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
-.spec-pill {
-  font-size: 10px;
-  padding: 3px 9px;
-  border-radius: 4px;
-  background: var(--branco);
-  color: var(--cinza-escuro);
-  border: 1px solid #E8E2F8;
-  font-weight: 500;
-}
+.spec-pill { font-size: 10px; padding: 3px 9px; border-radius: 4px; background: var(--branco); color: var(--cinza-escuro); border: 1px solid #E8E2F8; font-weight: 500; }
 
-/* ── FOOTER ── */
-footer {
-  background: var(--azul);
-  text-align: center;
-  padding: 32px 40px;
-  font-size: 12px;
-  color: rgba(255,255,255,0.4);
-  font-weight: 300;
-  letter-spacing: 0.5px;
-}
+footer { background: var(--azul); text-align: center; padding: 32px 40px; font-size: 12px; color: rgba(255,255,255,0.4); font-weight: 300; letter-spacing: 0.5px; }
 footer .footer-logo { margin-bottom: 12px; }
 
 @media (max-width: 720px) {
   .site-header { padding: 0 20px; }
   .hero-wrap, .section-wrap { padding-left: 16px; padding-right: 16px; }
   .hero-composition { grid-template-columns: 1fr; }
-  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .stats-row { grid-template-columns: repeat(2,1fr); }
   .day { min-height: 78px; }
   .day-title { display: none; }
   .modal-body, .modal-hero { padding: 20px; }
@@ -626,28 +225,25 @@ footer .footer-logo { margin-bottom: 12px; }
 </head>
 <body>
 
-<!-- HEADER -->
 <header class="site-header">
-  <!-- Trocafy logo in SVG -->
   <svg class="logo-svg" viewBox="0 0 260 70" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Trocafy">
     <text x="0" y="54" font-family="Inter, sans-serif" font-weight="800" font-size="58" fill="white" letter-spacing="-2">trocafy</text>
   </svg>
   <div class="header-right">
-    <span class="header-meta">Calendário Editorial · Maio 2025</span>
+    <span class="header-meta">Calendário Editorial · Maio 2026</span>
     <span class="hbadge">Instagram</span>
     <span class="hbadge">Facebook</span>
   </div>
 </header>
 
 <main>
-  <!-- HERO -->
   <div class="hero-wrap">
     <div class="hero-composition">
       <div class="shape-block shape-main">
         <div class="hero-eyebrow">Planejamento de Conteúdo</div>
         <h1 class="hero-title">
           Calendário Editorial
-          <strong>Maio 2025</strong>
+          <strong>Maio 2026</strong>
         </h1>
         <p class="hero-desc">Pautas, legendas e direcionamentos visuais para Instagram e Facebook. Clique em qualquer post para ver todos os detalhes.</p>
       </div>
@@ -656,23 +252,22 @@ footer .footer-logo { margin-bottom: 12px; }
       </div>
     </div>
 
-    <!-- STATS -->
     <div class="stats-row">
-      <div class="stat"><div class="stat-num">15</div><div class="stat-lbl">Posts no mês</div></div>
-      <div class="stat"><div class="stat-num">30</div><div class="stat-lbl">Publicações totais</div></div>
-      <div class="stat"><div class="stat-num">3</div><div class="stat-lbl">Campanhas ativas</div></div>
-      <div class="stat"><div class="stat-num">4×</div><div class="stat-lbl">Por semana</div></div>
+      <div class="stat"><div class="stat-num">21</div><div class="stat-lbl">Posts no mês</div></div>
+      <div class="stat"><div class="stat-num">5</div><div class="stat-lbl">Campanhas ativas</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-lbl">Posts de Trade-in</div></div>
+      <div class="stat"><div class="stat-num">5×</div><div class="stat-lbl">Posts de Marca</div></div>
     </div>
   </div>
 
-  <!-- FILTERS -->
   <div class="section-wrap">
     <div class="filters-row" id="campFilter">
-      <div class="camp-tag camp-tag-maes" data-filter="maes" onclick="toggleFilter('maes',this)"><span class="camp-dot"></span>Dia das Mães</div>
-      <div class="camp-tag camp-tag-nerd" data-filter="nerd" onclick="toggleFilter('nerd',this)"><span class="camp-dot"></span>Orgulho Nerd</div>
+      <div class="camp-tag camp-tag-maes"     data-filter="maes"     onclick="toggleFilter('maes',this)"><span class="camp-dot"></span>Dia das Mães</div>
+      <div class="camp-tag camp-tag-nerd"     data-filter="nerd"     onclick="toggleFilter('nerd',this)"><span class="camp-dot"></span>Orgulho Nerd</div>
       <div class="camp-tag camp-tag-imbativel" data-filter="imbativel" onclick="toggleFilter('imbativel',this)"><span class="camp-dot"></span>Imbatíveis da Semana</div>
-      <div class="camp-tag camp-tag-sazonal" data-filter="sazonal" onclick="toggleFilter('sazonal',this)"><span class="camp-dot"></span>Datas Sazonais</div>
-      <div class="camp-tag camp-tag-marca" data-filter="marca" onclick="toggleFilter('marca',this)"><span class="camp-dot"></span>Marca / Produto</div>
+      <div class="camp-tag camp-tag-sazonal"  data-filter="sazonal"  onclick="toggleFilter('sazonal',this)"><span class="camp-dot"></span>Datas Sazonais</div>
+      <div class="camp-tag camp-tag-marca"    data-filter="marca"    onclick="toggleFilter('marca',this)"><span class="camp-dot"></span>Marca / Produto</div>
+      <div class="camp-tag camp-tag-tradein"  data-filter="tradein"  onclick="toggleFilter('tradein',this)"><span class="camp-dot"></span>Trade-in</div>
     </div>
 
     <div class="week-header">
@@ -688,7 +283,6 @@ footer .footer-logo { margin-bottom: 12px; }
   </div>
 </main>
 
-<!-- MODAL -->
 <div class="overlay" id="overlay" onclick="handleOverlayClick(event)">
   <div class="modal" id="modal">
     <button class="modal-close" onclick="closeModal()">×</button>
@@ -703,167 +297,228 @@ footer .footer-logo { margin-bottom: 12px; }
       <text x="0" y="38" font-family="Inter, sans-serif" font-weight="800" font-size="42" fill="white" opacity="0.4" letter-spacing="-1.5">trocafy</text>
     </svg>
   </div>
-  Calendário Editorial · Maio 2025 · Uso interno da equipe de marketing
+  Calendário Editorial · Maio 2026 · Uso interno da equipe de marketing
 </footer>
 
 <script>
+// =============================================================
+// MAIO 2026 — começa numa SEXTA-FEIRA (startDay = 5)
+// Feriados: 1/mai Dia do Trabalhador | 4/mai Star Wars Day
+//           10/mai Dia das Mães      | 25/mai Dia do Orgulho Nerd
+// Corpus Christi = 4/jun (FORA de maio — removido)
+// =============================================================
+
 const POSTS = {
+
+  // ─── 1 MAI (Sex) · Dia do Trabalhador ───────────────────────
   1: {
     camp:'sazonal', tag:'tag-sazonal', campLabel:'Data Sazonal',
     campBadgeStyle:'background:#FEF3C7;color:#B45309',
-    title:'Tecnologia que trabalha por você',
-    diaNome:'Qui, 1 de maio', diaNomeSpecial:'🎉 Dia do Trabalhador',
+    title:'Tecnologia que trabalha tanto quanto você',
+    diaNome:'Sex, 1 de maio', diaNomeSpecial:'🎉 Dia do Trabalhador',
     platforms:['IG','FB'],
-    briefing:'Mensagem comemorativa e leve pelo Dia do Trabalhador. Foco em gerar identificação emocional — a Trocafy como aliada de quem trabalha duro e merece um tech bom sem pagar caro. Evitar tom institucional pesado.',
-    legenda:`Hoje é feriado, mas a tecnologia nunca tira folga. 🛠️
+    briefing:'Mensagem comemorativa e leve pelo Dia do Trabalhador. Posicionar a Trocafy como aliada de quem trabalha duro e merece tech de qualidade sem pagar o dobro. Inspirado no criativo "O upgrade que sua carreira precisava, pelo preço que você pode pagar" — conexão direta com lifestyle profissional.',
+    legenda:`Você trabalha duro o ano todo. O seu celular deveria fazer o mesmo. 🛠️
 
-Você trabalha duro o ano todo — merece um celular que acompanhe seu ritmo. Na Trocafy, você encontra seminovos certificados com qualidade de primeiro linha... só que sem pagar de primeiro linha. 😎
+Mas pagar R$ 8.000 num aparelho novo não é inteligente — é apenas caro.
 
-Aproveita o feriado pra dar aquela olhada no catálogo. Vai que tem um aparelho te esperando lá.`,
-    hashtags:'#DiaDoTrabalhador #Trocafy #CelularSeminovo #TechQueValePena #SuaEscolhaInteligente',
-    stories:'Stories com enquete: "Você troca de celular com que frequência?" 📱 Gera dado e engajamento ao mesmo tempo.',
+Na Trocafy você encontra o mesmo desempenho, verificado em 50+ itens de qualidade, com garantia de 3 meses e entrega rápida. Pelo preço que faz sentido pra sua vida.
+
+Aproveita o feriado pra dar aquela olhada no catálogo. Vai que tem um aparelho te esperando lá. 😎`,
+    hashtags:'#DiaDoTrabalhador #Trocafy #CelularSeminovo #UpgradeInteligente #SuaEscolhaInteligente #TechQueValePena',
+    stories:'Stories com enquete: "Qual celular você usaria no trabalho hoje?" — gera dado e engajamento ao mesmo tempo.',
     paleta:[{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#F59E0B',nome:'Âmbar feriado'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Roxo e rosa institucionais com âmbar como acento festivo do feriado.',
+    paletaNote:'Roxo e rosa institucionais com âmbar como acento festivo. Referência visual: criativo "upgrade de carreira" com lifestyle profissional.',
     formato:'Imagem estática',
-    layout:'Fundo roxo Trocafy. Celular em destaque centralizado. Texto "Dia do Trabalhador" em Inter Light grande. Forma retangular rosa assimétrica no canto (elemento gráfico da marca). Logo branco no rodapé.',
+    layout:'Fundo roxo Trocafy. Celular em destaque centralizado com pessoa em contexto de trabalho (notebook + café). Texto "Dia do Trabalhador" em Inter Light grande. Forma retangular rosa assimétrica no canto. Logo branco no rodapé.',
     specs:['Feed 1:1','1080×1080px','Inter Light nos títulos']
   },
-  3: {
-    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
-    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
-    title:'Warm-up: O presente que ela merece',
-    diaNome:'Sáb, 3 de maio',
-    platforms:['IG','FB'],
-    briefing:'Início da campanha Dia das Mães. Objetivo: plantar a semente da ideia de presentear com celular seminovo. Tom emocional e suave. Não forçar venda ainda — criar desejo e identificação.',
-    legenda:`Você já pensou no presente da sua mãe? 🌸
 
-A gente sabe: ela merece tudo. Mas "tudo" não precisa custar uma fortuna. Na Trocafy, você encontra celulares seminovos certificados — perfeitos pra presentear com muito amor e economia consciente. 💚
-
-Faltam poucos dias. Que tal começar a olhar?`,
-    hashtags:'#DiadasMaes #TrocafyParaMaes #PresentePerfeito #CelularSeminovo #SuaEscolhaInteligente',
-    stories:'Caixinha de perguntas: "O que sua mãe mais usa no celular?" Respostas viram pauta para posts seguintes.',
-    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#FFE0EA',nome:'Rosa claro'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Rosa como cor dominante da campanha Mães. Roxo aparece nos elementos de marca.',
-    formato:'Carrossel (3–4 slides)',
-    layout:'Fundo rosa. Forma retangular com foto da mãe dentro (elemento gráfico Trocafy). Texto em Inter ExtraLight. Slides 2–3: modelos de celular sobre fundo roxo. Slide final: CTA.',
-    specs:['Feed 4:5 (portrait)','1080×1350px','Fonte Inter ExtraLight em títulos']
-  },
-  6: {
-    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
-    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
-    title:'Por que seminovo é o presente ideal?',
-    diaNome:'Ter, 6 de maio',
-    platforms:['IG','FB'],
-    briefing:'Post educativo e comparativo. Quebrar objeção de quem associa "seminovo" com risco ou baixa qualidade. Usar dados concretos: economia percentual, certificação, garantia.',
-    legenda:`Vamos ser diretos aqui? 💬
-
-Um iPhone novo pode custar R$ 8.000. O mesmo modelo na Trocafy? Até 50% mais barato — com certificação de qualidade, garantia e tudo que sua mãe merece.
-
-A diferença fica na conta bancária. A alegria é a mesma. 🥰
-
-Arrasta o carrossel e descobre como funciona nossa certificação.`,
-    hashtags:'#CelularSeminovo #EconomiaSmart #DiadasMaes #Trocafy #CompraConsciente #VerificadoTrocafy',
-    stories:'Sequência: Stories "Mito vs Verdade" sobre celulares seminovos. Ex: "Seminovo é igual a arranhado" → MITO.',
-    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#00B37E',nome:'Verde economia'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Verde entra para representar economia/aprovação. Rosa e roxo mantêm campanha.',
-    formato:'Carrossel educativo (5 slides)',
-    layout:'Slide 1: % de desconto em tipografia enorme Inter Bold sobre fundo roxo. Slides 2–4: comparativo visual lado a lado (fundo dividido rosa/azul escuro). Slide 5: CTA com forma assimétrica Trocafy.',
-    specs:['Feed 1:1','1080×1080px','Inter Bold para números de impacto']
-  },
-  8: {
+  // ─── 4 MAI (Seg) · Star Wars Day ────────────────────────────
+  4: {
     camp:'sazonal', tag:'tag-sazonal', campLabel:'Data Sazonal',
     campBadgeStyle:'background:#FEF3C7;color:#B45309',
     title:'"Que a troca esteja com você"',
-    diaNome:'Qui, 8 de maio', diaNomeSpecial:'⭐ Star Wars Day + Dia do Marketing',
+    diaNome:'Seg, 4 de maio', diaNomeSpecial:'⭐ Star Wars Day',
     platforms:['IG','FB'],
-    briefing:'Post de humor e cultura pop. Aproveitar o Star Wars Day para um post leve que gere compartilhamento. Tom descontraído, memes welcome. Tangencia também o Dia do Profissional de Marketing.',
+    briefing:'Post de humor e cultura pop. Star Wars Day (May the 4th) gera altíssimo engajamento orgânico — explorar o trocadilho "Que a troca esteja com você" alinhado ao nome da marca. Tom leve, descontraído, memes são bem-vindos.',
     legenda:`"Que a troca esteja com você." ✨
 
-A gente não tem sabre de luz, mas tem celular seminovo certificado — e honestamente? A gente acha que a nossa oferta é mais útil no dia a dia.
+Hoje é o dia mais sagrado para quem ama Star Wars — e também pra gente, que vive de trocar.
 
-Seja qual for o seu lado da Força, na Trocafy você encontra o tech certo. May the tech be with you. 🚀`,
-    hashtags:'#StarWarsDay #MayTheFourth #Trocafy #CelularSeminovo #Nerd #TechParaTodos',
-    stories:'Enquete: "Qual lado você escolhe? 🔴 Vader (celular novinho caríssimo) ou 🟢 Luke (seminovo baratinho)".',
+A gente não tem sabre de luz. Mas temos celular seminovo certificado com garantia. E honestamente? Nossa oferta vai ser mais útil no seu dia a dia.
+
+May the tech be with you. 🚀`,
+    hashtags:'#MayTheFourth #StarWarsDay #Trocafy #CelularSeminovo #QueTrocaEstejaComVoce #NerdPorNatureza',
+    stories:'Enquete: "Qual lado você escolhe? 🔴 Vader (celular novinho a R$ 8.000) ou 🟢 Luke (seminovo baratinho com garantia)".',
     paleta:[{hex:'#0A0A0F',nome:'Preto espacial'},{hex:'#FFD700',nome:'Amarelo Star Wars'},{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'}],
-    paletaNote:'Fundo preto + amarelo icônico do Star Wars. Rosa Trocafy como acento de identidade.',
-    formato:'Imagem estática ou Reels curto',
-    layout:'Fundo preto. Texto em amarelo estilo "abertura Star Wars" (Inter ExtraLight inclinado). Forma retangular roxa com celular flutuando. Logo Trocafy branco no rodapé.',
+    paletaNote:'Fundo preto + amarelo icônico do Star Wars. Rosa Trocafy como acento de identidade de marca.',
+    formato:'Imagem estática ou Reels curto (15s)',
+    layout:'Fundo preto. Texto em amarelo estilo abertura Star Wars (Inter ExtraLight inclinado). Forma retangular roxa com celular flutuando. Logo Trocafy branco no rodapé.',
     specs:['Feed 1:1 ou 4:5','Reels 9:16 se vídeo','1080×1920px']
   },
-  9: {
-    camp:'imbativel', tag:'tag-imbativel', campLabel:'Imbatível da Semana',
-    campBadgeStyle:'background:#DFFAF2;color:#00B37E',
-    title:'Imbatível #1 — Estreia da campanha',
-    diaNome:'Sex, 9 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
-    platforms:['IG','FB'],
-    briefing:'Primeira divulgação da campanha Imbatíveis. Apresentar o conceito ao público e revelar o primeiro celular com preço especial. Gerar urgência e expectativa. Energia alta — parecer um lançamento.',
-    legenda:`🚨 NOVIDADE: chegou a campanha IMBATÍVEIS DA SEMANA!
 
-Toda sexta a gente seleciona UM celular especial e coloca com o menor preço da semana. Sem pegadinha, sem taxa escondida — só oportunidade real pra quem é rápido.
-
-Esta semana: [MODELO DO CELULAR] por R$ [PREÇO] 🔥
-
-👉 Corre no link da bio antes que acabe. Troca feita = vida melhor.`,
-    hashtags:'#ImbatyvelDaSemana #Trocafy #CelularSeminovo #OfertaRelampago #TechBarato #SextaFeira',
-    stories:'Contagem regressiva 48h. Stories com cronômetro nativo do Instagram. "Revelando o Imbatível desta semana em…"',
-    paleta:[{hex:'#00B37E',nome:'Verde Imbatível'},{hex:'#DFFAF2',nome:'Verde claro'},{hex:'#002661',nome:'Azul escuro'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Verde como cor exclusiva da campanha Imbatíveis — criar identidade própria reconhecível toda sexta.',
-    formato:'Imagem estática com elemento de urgência',
-    layout:'Fundo azul escuro Trocafy. Celular centralizado com halo verde. Preço em Inter Bold 80pt. Tag "Imbatível da Semana" em verde no canto superior. Forma assimétrica verde saindo do canto inferior.',
-    specs:['Feed 1:1','1080×1080px','Stories complementar 9:16']
-  },
-  13: {
+  // ─── 5 MAI (Ter) · Warm-up Dia das Mães ────────────────────
+  5: {
     camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
     campBadgeStyle:'background:#FFE0EA;color:#FF4075',
-    title:'Depoimentos reais — presentes que fizeram diferença',
-    diaNome:'Ter, 13 de maio',
+    title:'Warm-up: O presente que ela realmente merece',
+    diaNome:'Ter, 5 de maio',
     platforms:['IG','FB'],
-    briefing:'Prova social. Recolher ou recrear depoimentos de clientes que presentearam suas mães. UGC é ouro aqui. Se não houver, usar depoimentos estilizados com nome+cidade. Formato carrossel de pessoas reais.',
-    legenda:`Nada fala mais alto do que quem já comprou. 🥹
+    briefing:'Início da campanha Dia das Mães (10/mai). Objetivo: plantar a semente da ideia de presentear com celular seminovo. Tom emocional e suave — não forçar venda ainda. Criar desejo e identificação. Referência do benchmark: "Flex Invertido" — celebrar a inteligência de pagar menos sem abrir mão do presente perfeito.',
+    legenda:`Ela merece tudo. Mas "tudo" não precisa custar uma fortuna. 🌸
 
-A Ana, de São Paulo, presenteou a mãe dela com um iPhone seminovo da Trocafy no ano passado. Hoje elas ainda se mandam meme todo dia.
+Um iPhone igual, verificado em 50+ itens, com 3 meses de garantia. Só que pela metade do preço.
 
-Qual será a história que você vai contar depois do Dia das Mães? 💌
+Sabe o que fica? A alegria dela ao abrir o presente. E o que sobra na sua conta. 💚
 
-Conta pra gente nos comentários: qual foi o presente que sua mãe jamais esqueceu?`,
-    hashtags:'#DiadasMaes #Trocafy #DepoimentoReal #CelularSeminovo #HistoriaReal #PresentePerfeito',
-    stories:'Repostar Stories de clientes que marcaram a Trocafy. Criar destaque "Mães Trocafy" no perfil.',
-    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#FFE0EA',nome:'Rosa fundo'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Fotos reais têm prioridade. Usar forma retangular Trocafy para enquadrar as fotos das clientes.',
-    formato:'Carrossel de depoimentos (3–5 slides)',
-    layout:'Cada slide: foto da cliente dentro da forma retangular assimétrica Trocafy + depoimento em Inter Light. Background alterna entre rosa e roxo. Último slide: CTA com link.',
-    specs:['Feed 1:1','Mín. 3 depoimentos','Fotos: pedir autorização']
+Faltam poucos dias. Que tal começar a olhar agora?`,
+    hashtags:'#DiadasMaes #TrocafyParaMaes #PresentePerfeito #CelularSeminovo #SuaEscolhaInteligente #PagueMetade',
+    stories:'Caixinha de perguntas: "O que sua mãe mais usa no celular?" — respostas viram pauta para os próximos posts.',
+    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#FFE0EA',nome:'Rosa claro'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Rosa como cor dominante da campanha Mães. Roxo nos elementos de marca. Referência: criativo "Pagueí metade e ninguém percebeu".',
+    formato:'Carrossel (3–4 slides)',
+    layout:'Slide 1: fundo rosa com frase de impacto em Inter ExtraLight. Slides 2–3: modelos de celular sobre fundo roxo com preço de/por. Slide final: CTA com forma assimétrica Trocafy.',
+    specs:['Feed 4:5 (portrait)','1080×1350px','Fonte Inter ExtraLight em títulos']
   },
-  15: {
+
+  // ─── 6 MAI (Qua) · Por que seminovo é o presente ideal? ─────
+  6: {
+    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
+    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
+    title:'Por que seminovo é o presente ideal para a sua mãe?',
+    diaNome:'Qua, 6 de maio',
+    platforms:['IG','FB'],
+    briefing:'Post educativo e comparativo. Quebrar objeção de quem associa "seminovo" com risco ou baixa qualidade. Usar dados concretos: economia percentual, 50+ itens de certificação, garantia. Referência direta do benchmark: criativo "A única diferença é o que sobra na sua conta" com caixa Trocafy vs caixa da Apple.',
+    legenda:`Vamos ser diretos? 💬
+
+Um iPhone novo pode custar R$ 8.000. O mesmo modelo na Trocafy? R$ 5.138 — verificado em 50+ itens, com garantia de 3 meses e 10 dias para devolução.
+
+A diferença de R$ 2.862 fica na sua conta. O amor que ela sente ao receber é exatamente o mesmo. 🥰
+
+Arrasta o carrossel e descobre como funciona nossa certificação.`,
+    hashtags:'#CelularSeminovo #EconomiaSmart #DiadasMaes #Trocafy #CompraConsciente #VerificadoTrocafy #AUnicaDiferenca',
+    stories:'Sequência "Mito vs Verdade" sobre celulares seminovos. Ex: "Seminovo é igual a arranhado" → MITO.',
+    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#00B37E',nome:'Verde economia'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Verde entra para representar economia/aprovação. Referência visual: criativo comparativo "De R$ 8.000 / Por R$ 5.138" com selo Garantia 3 Meses.',
+    formato:'Carrossel educativo (5 slides)',
+    layout:'Slide 1: % de desconto enorme em Inter Bold sobre fundo roxo. Slides 2–4: comparativo visual lado a lado (caixa Apple vs caixa Trocafy com badge garantia). Slide 5: CTA com forma assimétrica.',
+    specs:['Feed 1:1','1080×1080px','Inter Bold para números de impacto']
+  },
+
+  // ─── 8 MAI (Sex) · Imbatível #1 + aquecimento Mães ─────────
+  8: {
+    camp:'imbativel', tag:'tag-imbativel', campLabel:'Imbatível da Semana',
+    campBadgeStyle:'background:#DFFAF2;color:#00B37E',
+    title:'Imbatível #1 — O presente Imbatível das Mães',
+    diaNome:'Sex, 8 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
+    platforms:['IG','FB'],
+    briefing:'Primeira divulgação da campanha Imbatíveis com timing estratégico — 2 dias antes do Dia das Mães. Apresentar o conceito e revelar o primeiro celular com preço especial. Dupla urgência: oferta relâmpago + data especial. Energia alta.',
+    legenda:`🚨 NOVIDADE: chegou a campanha IMBATÍVEIS DA SEMANA!
+
+Toda sexta a gente seleciona UM celular especial com o menor preço da semana. Sem pegadinha, sem taxa escondida.
+
+E essa semana tem timing perfeito: faltam 2 dias pro Dia das Mães. 🌸
+
+🔥 [MODELO] por R$ [PREÇO] · Só até domingo ou enquanto durar o estoque.
+
+👉 Link na bio. Presente garantido. Mamãe feliz. ⚡`,
+    hashtags:'#ImbatyvelDaSemana #Trocafy #CelularSeminovo #DiadasMaes #OfertaRelampago #SextaFeira',
+    stories:'Contagem regressiva 48h. Stories com cronômetro nativo do Instagram + sticker "Presente pra Mamãe 🌸".',
+    paleta:[{hex:'#00B37E',nome:'Verde Imbatível'},{hex:'#FF4075',nome:'Rosa Mães'},{hex:'#002661',nome:'Azul escuro'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Verde Imbatível com toque rosa da campanha Mães — fusão estratégica das duas campanhas.',
+    formato:'Imagem estática com urgência',
+    layout:'Fundo azul escuro Trocafy. Celular centralizado com halo verde. Preço em Inter Bold 80pt. Tag "Imbatível da Semana" em verde + laço rosa decorativo. Forma assimétrica verde no canto inferior.',
+    specs:['Feed 1:1','1080×1080px','Stories complementar 9:16']
+  },
+
+  // ─── 9 MAI (Sáb) · Véspera do Dia das Mães ─────────────────
+  9: {
+    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
+    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
+    title:'Última chance: presente de Mães com entrega rápida',
+    diaNome:'Sáb, 9 de maio',
+    platforms:['IG','FB'],
+    briefing:'Urgência máxima — véspera do Dia das Mães. Comunicação de last call com destaque total para prazo de entrega. Tom direto e prático: quem ainda não comprou precisa tomar decisão AGORA.',
+    legenda:`⏰ Última chamada pro presente da sua mãe.
+
+Amanhã é o dia. Ainda dá tempo? Depende de onde você compra.
+
+Na Trocafy a entrega é rápida — e o celular chega verificado, embalado com cuidado e com garantia real.
+
+Corre agora. Ela merece. 🌸`,
+    hashtags:'#DiadasMaes #UltimaChance #Trocafy #EntregaRapida #CelularSeminovo #Amanha',
+    stories:'Stories com sticker de contagem regressiva + CTA direto para o link. "Falta 1 dia 🌸".',
+    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#F59E0B',nome:'Âmbar urgência'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Âmbar de urgência + rosa da campanha. Comunicação direta e emocional ao mesmo tempo.',
+    formato:'Imagem estática simples (alta velocidade de leitura)',
+    layout:'Fundo rosa. Texto enorme "AMANHÃ É O DIA" em Inter Bold branco. Selo de entrega rápida em âmbar. Produto com preço. Logo Trocafy no rodapé.',
+    specs:['Feed 1:1','1080×1080px','Texto grande e legível — leitura rápida']
+  },
+
+  // ─── 12 MAI (Ter) · Marca — "Pagueí metade" ─────────────────
+  12: {
     camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
     campBadgeStyle:'background:#E0ECFF;color:#1A4494',
-    title:'Como funciona a certificação Trocafy?',
-    diaNome:'Qui, 15 de maio',
+    title:'"Paguei metade e ninguém percebeu"',
+    diaNome:'Ter, 12 de maio',
     platforms:['IG','FB'],
-    briefing:'Post educativo de marca. Mostrar bastidores do processo de qualidade — constrói confiança e diferencia a Trocafy. Mencionar os 39 itens de verificação (dado real do brandbook). Formato infográfico.',
-    legenda:`Você sabia que todo celular da Trocafy passa por 39 pontos de verificação antes de chegar nas suas mãos? 🔍
+    briefing:'Ângulo "Flex Invertido" inspirado no benchmark: celebrar a inteligência de pagar menos. Gen Z valoriza esperteza financeira como status. Tom irreverente e confiante — não é sobre ser barato, é sobre ser esperto. Referência direta ao criativo "Paguei metade e ninguém percebeu 🤭✨".',
+    legenda:`Spoiler: meu celular custou metade do que o seu. E ninguém percebeu. 🤭✨
 
-Aqui não é qualquer coisa que entra no catálogo. A gente testa, verifica e certifica — de bateria a câmera, de software a estrutura física.
+Câmera? Absurda. Tela? Impecável. Desempenho? Idêntico.
 
-Arrasta pra ver as etapas do nosso processo. Porque a gente acredita que compra segura = compra feliz. ✅`,
-    hashtags:'#Trocafy #VerificadoTrocafy #TransparenciaAcimaDeTudo #CompraSegura #39Itens #SeminovoDeVerdade',
-    stories:'Série de Stories "Por dentro da Trocafy": vídeos curtos de cada etapa. Autêntico bate melhor que produzido.',
-    paleta:[{hex:'#002661',nome:'Azul escuro Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa detalhe'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Azul escuro Trocafy transmite confiança e seriedade técnica. Sair do rosa para diferenciar.',
-    formato:'Carrossel infográfico (6 slides)',
-    layout:'Fundo azul escuro Trocafy. Slide 1: "Verificado em 39 itens" em Inter ExtraLight grande. Slides 2–6: cada etapa com ícone simples branco, título Inter Bold e 1 frase Inter Light. Forma assimétrica rosa como decoração.',
-    specs:['Feed 1:1','1080×1080px','Ícones brancos consistentes']
+A única diferença é o que sobrou na minha conta — e o que não precisei parcelar por 24 meses.
+
+Na Trocafy a gente chama isso de escolha inteligente. Você pode chamar do jeito que quiser.`,
+    hashtags:'#PagueiMetade #EscolhaInteligente #Trocafy #CelularSeminovo #FlexInvertido #SmartNotNew',
+    stories:'Reels curto 15s: pessoa mostrando celular + frase "custou metade". CTA: "descobre como" → link na bio.',
+    paleta:[{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#002661',nome:'Azul escuro'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Identidade Trocafy pura. Referência visual direta ao criativo "Paguei metade e ninguém percebeu" com estética urban/Gen Z.',
+    formato:'Reels ou imagem estática (lifestyle)',
+    layout:'Foto de pessoa em contexto urbano segurando celular. Tipografia solta com emoji integrado. Logo Trocafy + tagline "Smart, not new." no rodapé. Tom editorial, não comercial.',
+    specs:['Reels 9:16 preferencial','Feed 4:5 se estático','Estética urban/editorial']
   },
-  16: {
+
+  // ─── 13 MAI (Qua) · Trade-in #1 ─────────────────────────────
+  13: {
+    camp:'tradein', tag:'tag-tradein', campLabel:'Trade-in',
+    campBadgeStyle:'background:#E0F2FE;color:#0EA5E9',
+    title:'Seu celular antigo vale mais do que você pensa',
+    diaNome:'Qua, 13 de maio', diaNomeSpecial:'🔄 Novo: Trade-in Trocafy',
+    platforms:['IG','FB'],
+    briefing:'Lançamento do modelo de Trade-in da Trocafy. Educar o público sobre o conceito: trocar o aparelho antigo por desconto no seminovo. Inspirado na estratégia da Trocafone com "Troca Fácil" e Magazine Luiza ("o usado como moeda de troca"). Posicionamento: o Trade-in Trocafy é mais transparente e com avaliação justa.',
+    legenda:`Novidade que vai mudar a forma como você troca de celular. 🔄
+
+Apresentamos o Trade-in Trocafy: traga seu aparelho antigo e abata direto no valor do seu próximo seminovo.
+
+Avaliação rápida. Proposta justa. Sem burocracia.
+
+📱 Você entrega o antigo
+💰 A gente avalia na hora
+✅ Desconto garantido no seminovo certificado
+
+Porque na Trocafy, trocar bem é o que a gente faz de melhor.`,
+    hashtags:'#TradeIn #TrocaTrocafy #Trocafy #CelularSeminovo #TroqueBem #UpgradeSmart #Recondicionado',
+    stories:'Sequência educativa: "Como funciona o Trade-in Trocafy em 3 passos". Stories com enquete: "Você trocaria seu celular antigo por desconto?".',
+    paleta:[{hex:'#0EA5E9',nome:'Azul Trade-in'},{hex:'#E0F2FE',nome:'Azul claro'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#00B37E',nome:'Verde aprovação'}],
+    paletaNote:'Azul exclusivo para comunicar o Trade-in como produto novo — diferenciar do verde Imbatível e do rosa Mães. Verde aparece no processo de aprovação.',
+    formato:'Carrossel (4 slides)',
+    layout:'Slide 1: "Seu celular antigo vale mais do que você pensa" em Inter ExtraLight sobre fundo azul escuro. Slides 2–4: passo a passo visual com ícones simples — entrega / avaliação / desconto. Forma retangular assimétrica Trocafy com seta de troca.',
+    specs:['Feed 1:1','1080×1080px','Nova paleta azul para Trade-in']
+  },
+
+  // ─── 15 MAI (Sex) · Imbatível #2 ────────────────────────────
+  15: {
     camp:'imbativel', tag:'tag-imbativel', campLabel:'Imbatível da Semana',
     campBadgeStyle:'background:#DFFAF2;color:#00B37E',
     title:'Imbatível #2 — Segunda semana',
-    diaNome:'Sex, 16 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
+    diaNome:'Sex, 15 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
     platforms:['IG','FB'],
-    briefing:'Segunda semana da campanha. Consolidar a identidade visual. Reforçar urgência — mencionar que o Imbatível anterior acabou rápido para criar FOMO.',
+    briefing:'Segunda semana da campanha Imbatíveis. Consolidar a identidade visual e criar o ritual semanal. Reforçar urgência — mencionar que o Imbatível anterior acabou rápido para criar FOMO.',
     legenda:`Voooltou! 🟢
 
-O Imbatível da semana passada foi embora em menos de 48h. Então presta atenção que essa semana tem mais — e de novo com preço que vai fazer você piscar duas vezes.
+O Imbatível da semana passada foi embora em menos de 48h. Então presta atenção: essa semana tem mais — e de novo com preço que vai fazer você piscar duas vezes.
 
 🔥 [MODELO] por R$ [PREÇO] · Só até domingo ou enquanto durar o estoque.
 
@@ -876,62 +531,97 @@ Link na bio. Já foi quem foi rápido semana passada — não fica pra trás des
     layout:'Template idêntico ao Imbatível #1. Apenas trocar o produto, preço e número da semana. Consistência = reconhecimento imediato.',
     specs:['Feed 1:1','1080×1080px','Template fixo — só adaptar produto']
   },
+
+  // ─── 19 MAI (Ter) · Marca — Transparência Radical ───────────
   19: {
-    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
-    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
-    title:'Countdown: 1 semana para o Dia das Mães',
-    diaNome:'Seg, 19 de maio',
+    camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
+    campBadgeStyle:'background:#E0ECFF;color:#1A4494',
+    title:'O que acontece com seu celular antes de chegar em você?',
+    diaNome:'Ter, 19 de maio',
     platforms:['IG','FB'],
-    briefing:'Urgência real — faltam 8 dias. Pico de compras começa aqui. Destacar prazo de entrega. Escolher os 3 modelos mais buscados.',
-    legenda:`⏰ Faltam 8 dias pro Dia das Mães.
+    briefing:'Estratégia de "Transparência Radical" do benchmark: mostrar os bastidores do processo de qualidade. Referência ao criativo "50+ Testes de Qualidade — o único usado que não te dá dor de cabeça". Construir confiança e quebrar a maior barreira: medo de comprar produto estragado.',
+    legenda:`Você já se perguntou o que acontece com um celular ANTES de chegar nas suas mãos? 🔍
 
-Se você ainda não garantiu o presente, vai que ainda dá tempo — mas é agora ou nunca, viu?
+Na Trocafy, cada aparelho passa por mais de 50 pontos de verificação:
 
-A gente separou os 3 modelos mais queridos pelas clientes pra facilitar sua vida:
+🔋 Bateria testada e aprovada
+📸 Câmera em todos os modos
+📶 Conectividade Wi-Fi, Bluetooth e 4G/5G
+🖥️ Tela: sem manchas, sem pixels mortos
+🔊 Alto-falantes, microfone e botões
 
-📱 [Modelo 1] — ideal pra quem ama câmera
-📱 [Modelo 2] — pra quem curte bateria duradoura
-📱 [Modelo 3] — pra quem quer tela grande
-
-Compras até [data] chegam antes do domingo. 💨 Link na bio.`,
-    hashtags:'#DiadasMaes #Trocafy #PresentePerfeito #ContadorRegressivo #CelularSeminovo #CorreQueDaTempo',
-    stories:'Stories com contagem regressiva nativa do Instagram. "Faltam X dias pro presente mais amado do ano 🌸".',
-    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#F59E0B',nome:'Âmbar urgência'},{hex:'#002661',nome:'Azul escuro'}],
-    paletaNote:'Âmbar entra como acento de urgência/atenção, mantendo o rosa da campanha.',
-    formato:'Carrossel com countdown visual',
-    layout:'Slide 1: relógio/countdown em Inter Bold enorme sobre fundo rosa. Slides 2–4: produto por slide, foto recortada sobre fundo roxo + preço. Slide 5: CTA urgente com prazo de entrega.',
-    specs:['Feed 4:5','1080×1350px','Countdown sticker nos Stories']
+Só depois de passar em tudo isso o celular entra no nosso catálogo. Porque a gente acredita que compra segura = compra feliz. ✅`,
+    hashtags:'#Trocafy #VerificadoTrocafy #50TestesDeQualidade #TransparenciaAcimaDeTudo #CompraSegura #SeminovoDeVerdade',
+    stories:'Série de Stories "Por dentro da Trocafy": vídeos curtos de cada etapa do processo. Autêntico bate melhor que produzido.',
+    paleta:[{hex:'#002661',nome:'Azul escuro Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa detalhe'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Azul escuro transmite confiança e seriedade técnica. Referência visual: criativo "50+ Testes" com técnico de jaleco + unboxing.',
+    formato:'Carrossel infográfico (6 slides)',
+    layout:'Fundo azul escuro Trocafy. Slide 1: "50+ Testes de Qualidade" em Inter ExtraLight grande. Slides 2–6: cada etapa com ícone simples branco, título Inter Bold e 1 frase Inter Light. Forma assimétrica rosa como decoração.',
+    specs:['Feed 1:1','1080×1080px','Ícones brancos consistentes']
   },
+
+  // ─── 20 MAI (Qua) · Trade-in #2 ─────────────────────────────
+  20: {
+    camp:'tradein', tag:'tag-tradein', campLabel:'Trade-in',
+    campBadgeStyle:'background:#E0F2FE;color:#0EA5E9',
+    title:'Trade-in: como calcular quanto vale o seu celular?',
+    diaNome:'Qua, 20 de maio', diaNomeSpecial:'🔄 Trade-in Trocafy',
+    platforms:['IG','FB'],
+    briefing:'Segundo post de Trade-in com foco educativo e desmistificador. Muita gente subestima o valor do aparelho antigo — mostrar que vale mais do que imagina e que o processo é simples. Referência: campanha Trocafone "Compramos seu usado / dinheiro no bolso". Diferenciar com processo mais transparente e sem burocracia.',
+    legenda:`Antes de guardar aquele celular na gaveta, quanto você acha que ele vale? 🤔
+
+A maioria das pessoas subestima — e acha que trocar não compensa. Mas compensa.
+
+Como funciona o Trade-in Trocafy:
+1️⃣ Você nos conta o modelo e o estado do aparelho
+2️⃣ A gente faz uma avaliação justa e transparente
+3️⃣ O valor é abatido direto no seu próximo seminovo
+
+Sem enrolação, sem surpresa. Só troca inteligente.
+
+Qual modelo você tem parado em casa? Conta pra gente 👇`,
+    hashtags:'#TradeIn #TrocaTrocafy #Trocafy #CelularRecondicionado #TroqueBem #EconomiaCircular #Recondicionado',
+    stories:'Quiz no Stories: "Quanto você acha que seu celular atual vale?" Revelar faixa de valores por modelo popular.',
+    paleta:[{hex:'#0EA5E9',nome:'Azul Trade-in'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#00B37E',nome:'Verde economia'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Azul Trade-in como cor dominante. Verde reforça economia. Paleta diferenciada consolida identidade visual do produto.',
+    formato:'Carrossel educativo (4 slides)',
+    layout:'Slide 1: celular antigo + seta + celular novo. Fundo azul Trade-in. Slides 2–4: passo a passo simplificado em Inter Light. Forma assimétrica Trocafy no canto.',
+    specs:['Feed 1:1','1080×1080px','Paleta azul exclusiva Trade-in']
+  },
+
+  // ─── 21 MAI (Qui) · Marca — Garantia como protagonista ──────
   21: {
-    camp:'maes', tag:'tag-maes', campLabel:'Dia das Mães',
-    campBadgeStyle:'background:#FFE0EA;color:#FF4075',
-    title:'Guia de presentes por tipo de mãe',
-    diaNome:'Qua, 21 de maio',
+    camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
+    campBadgeStyle:'background:#E0ECFF;color:#1A4494',
+    title:'A garantia que a maioria dos usados não te dá',
+    diaNome:'Qui, 21 de maio',
     platforms:['IG','FB'],
-    briefing:'Conteúdo leve, divertido e altamente compartilhável. Pessoas se identificam com "tipos de mãe" e marcam amigas. Tom bem-humorado — cada tipo com emoji, frase irônica/afetiva e sugestão de produto.',
-    legenda:`Toda mãe é única. Mas todo celular certo também. 🌸
+    briefing:'Referência do benchmark: "Garantia como Protagonista — o HERÓI é o selo de garantia, não o aparelho". Quebrar a barreira do medo: o principal motivo de hesitação em comprar seminovo é não ter suporte se der errado. Posicionar a garantia de 3 meses + 10 dias de devolução como diferencial radical.',
+    legenda:`O maior medo de comprar um celular usado é: "e se der problema?"
 
-Arrasta pra descobrir qual aparelho combina com a sua:
+A gente entende. E foi por isso que fizemos diferente. 🛡️
 
-📸 A mãe fotógrafa → quer câmera boa
-🎮 A mãe gamer → bateria que não para
-💬 A mãe do WhatsApp → tela linda e sem travar
-🌱 A mãe consciente → quer seminovo de qualidade
+✅ 3 meses de garantia real — sem letra miúda
+✅ 10 dias pra devolver se mudar de ideia
+✅ 50+ itens verificados antes de sair daqui
+✅ Suporte de verdade, com gente real
 
-Marca aqui alguém que já sabe exatamente qual é a mãe dela 👇`,
-    hashtags:'#DiadasMaes #GuiaDePresentesMAE #Trocafy #CelularSeminovo #MarcaAlguem #HumorComCarinho',
-    stories:'Enquete interativa: "Qual é a sua mãe?" com os 4 tipos. Resultados viram Story de resposta.',
-    paleta:[{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFE0EA',nome:'Rosa fundo'},{hex:'#FFFFFF',nome:'Branco'}],
-    paletaNote:'Rosa e roxo Trocafy em alternância nos slides. Tom mais leve pede formas asssimétricas menores.',
-    formato:'Carrossel (5 slides)',
-    layout:'Slide 1: "Qual é a sua mãe?" em Inter ExtraLight sobre fundo roxo. Slides 2–5: um tipo por slide, emoji grande centralizado, frase Inter Light, produto no rodapé com forma assimétrica rosa.',
-    specs:['Feed 1:1','1080×1080px','Emojis grandes como elemento gráfico']
+O único usado que não te dá dor de cabeça.`,
+    hashtags:'#GarantiaTrocafy #Trocafy #CelularSeminovo #CompraSegura #3MesesDeGarantia #SemLetraMiuda',
+    stories:'Stories educativo: "Entendendo a garantia Trocafy em 60 segundos". Formato Q&A com perguntas reais de clientes.',
+    paleta:[{hex:'#00B37E',nome:'Verde garantia'},{hex:'#002661',nome:'Azul escuro'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Verde como cor da confiança/aprovação. Referência visual: criativo com escudo "Garantia 3 Meses" em verde como elemento principal.',
+    formato:'Imagem estática ou carrossel curto (3 slides)',
+    layout:'Slide 1: escudo "Garantia 3 Meses" em tamanho enorme sobre fundo azul escuro — o selo é a estrela, não o celular. Slide 2: lista de itens cobertos em Inter Light branco. Slide 3: CTA.',
+    specs:['Feed 1:1','1080×1080px','Escudo como elemento herói']
   },
-  23: {
+
+  // ─── 22 MAI (Sex) · Imbatível #3 ────────────────────────────
+  22: {
     camp:'imbativel', tag:'tag-imbativel', campLabel:'Imbatível da Semana',
     campBadgeStyle:'background:#DFFAF2;color:#00B37E',
     title:'Imbatível #3 — Melhor do mês?',
-    diaNome:'Sex, 23 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
+    diaNome:'Sex, 22 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
     platforms:['IG','FB'],
     briefing:'Terceiro Imbatível. Criar comparação com os anteriores para gerar engajamento. Antecipar no Stories com "reveal" antes do post. Votação antes de revelar.',
     legenda:`Será que esse é o melhor Imbatível do mês? 🤔
@@ -948,16 +638,18 @@ PS: qual dos 3 imbatíveis foi o seu favorito? Fala nos comentários 👇`,
     paleta:[{hex:'#00B37E',nome:'Verde Imbatível'},{hex:'#002661',nome:'Azul escuro'},{hex:'#F59E0B',nome:'Âmbar troféu'},{hex:'#FFFFFF',nome:'Branco'}],
     paletaNote:'Âmbar dourado para sugerir "melhor da semana". Verde mantém identidade Imbatível.',
     formato:'Imagem estática (template Imbatível) + badge diferenciador',
-    layout:'Template base dos Imbatíveis. Adicionar badge "Semana 3" em âmbar. Elemento "Melhor até agora?" como fita diagonal no canto superior.',
+    layout:'Template base dos Imbatíveis. Badge "Semana 3" em âmbar. Elemento "Melhor até agora?" como fita diagonal no canto superior.',
     specs:['Feed 1:1','1080×1080px','Badge âmbar diferenciador']
   },
+
+  // ─── 25 MAI (Seg) · Dia do Orgulho Nerd ─────────────────────
   25: {
     camp:'nerd', tag:'tag-nerd', campLabel:'Orgulho Nerd',
     campBadgeStyle:'background:#EDE5FF;color:#5400D9',
     title:'Dia do Orgulho Nerd — início da campanha',
-    diaNome:'Dom, 25 de maio', diaNomeSpecial:'🤓 Dia do Orgulho Nerd',
+    diaNome:'Seg, 25 de maio', diaNomeSpecial:'🤓 Dia do Orgulho Nerd',
     platforms:['IG','FB'],
-    briefing:'Lançamento da campanha Orgulho Nerd coincidindo com a data oficial. Tom de celebração e pertencimento. Ativar a comunidade nerd/tech da Trocafy. Quiz e perguntas funcionam bem aqui.',
+    briefing:'Lançamento da campanha Orgulho Nerd coincidindo com a data oficial (25/mai). Tom de celebração e pertencimento. Ativar a comunidade nerd/tech da Trocafy. Referência benchmark: posicionamento "Buy smart, not new" da Swappie — o nerd que entende de tech escolhe seminovo.',
     legenda:`Ser nerd é usar o melhor tech pagando o que é justo. 🤓✨
 
 Hoje é o Dia do Orgulho Nerd — e a gente tem muito orgulho de ser a marca de quem entende de tecnologia de verdade.
@@ -965,21 +657,50 @@ Hoje é o Dia do Orgulho Nerd — e a gente tem muito orgulho de ser a marca de 
 Aqui não tem papo furado: você sabe o que quer, a gente tem o que você precisa — certificado, com garantia e sem enrolação.
 
 Conta pra gente: qual foi seu primeiro celular? 📱👇 (Spoiler: vai ter gente envergonhada aqui.)`,
-    hashtags:'#OrgulhoNerd #DiaNerd #Trocafy #NerdPorNatureza #TechConsciente #CelularSeminovo',
+    hashtags:'#OrgulhoNerd #DiaNerd #Trocafy #NerdPorNatureza #TechConsciente #CelularSeminovo #BuySmartNotNew',
     stories:'Quiz no Stories: "Qual nerd você é?" (tech, gamer, cinéfilo, bookdragon). Resultado leva a sugestão de celular.',
     paleta:[{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#EDE5FF',nome:'Roxo claro'},{hex:'#FF4075',nome:'Rosa acento'},{hex:'#002661',nome:'Azul escuro'}],
     paletaNote:'Roxo Trocafy como cor dominante da campanha Nerd. Rosa aparece como acento de identidade de marca.',
     formato:'Imagem estática ou Reels curto (15s)',
-    layout:'Fundo roxo Trocafy escuro. Tipografia Inter ExtraLight em branco, grande. Forma retangular rosa assimétrica no canto com elemento decorativo geek (pixel, circuito). Logo branco.',
+    layout:'Fundo roxo escuro Trocafy. Tipografia Inter ExtraLight em branco, grande. Forma retangular rosa assimétrica no canto com elemento decorativo geek (pixel, circuito). Logo branco.',
     specs:['Feed 1:1 ou 4:5','Reels 9:16 se vídeo','Tom roxo escuro para diferenciar do padrão']
   },
+
+  // ─── 26 MAI (Ter) · Marca — Cálculo de Estilo de Vida ───────
+  26: {
+    camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
+    campBadgeStyle:'background:#E0ECFF;color:#1A4494',
+    title:'Com a economia, você pagou o quê?',
+    diaNome:'Ter, 26 de maio',
+    platforms:['IG','FB'],
+    briefing:'"Cálculo de Estilo de Vida" — estratégia do benchmark: mostrar que a economia gerada pelo seminovo pode pagar experiências reais (show, viagem, festival). Transformar o dado frio de preço em algo emocional e concreto. Tom de cumplicidade: "você foi esperto e aproveitou bem o dinheiro que sobrou".',
+    legenda:`Com os R$ 2.862 que economizei no celular, eu comprei... 🤔
+
+🎵 Ingresso pro show + hospedagem
+✈️ Passagem de ida e volta pra uma capital
+🏄 3 dias de viagem com tudo pago
+📚 1 ano de cursos online
+
+E ainda fiquei com o mesmo celular — verificado, com garantia, perfeito.
+
+Conta pra gente: no que você investiria a economia? 👇`,
+    hashtags:'#EscolhaInteligente #Trocafy #CelularSeminovo #ComAEconomia #EstiloDeVida #SmartNotNew #CalculoDeVida',
+    stories:'Série de Stories interativos: "Descobre o que você compraria com a economia" — caixinha de resposta.',
+    paleta:[{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa Trocafy'},{hex:'#F59E0B',nome:'Âmbar experiência'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Âmbar aparece representando experiências/celebração. Roxo e rosa mantêm identidade de marca.',
+    formato:'Carrossel (4 slides)',
+    layout:'Slide 1: valor economizado em Inter Bold enorme sobre fundo roxo. Slides 2–4: uma experiência por slide com foto lifestyle e valor correspondente. Slide final: "e ainda fico com celular de qualidade — Trocafy".',
+    specs:['Feed 1:1','1080×1080px','Fotos lifestyle de alta qualidade']
+  },
+
+  // ─── 27 MAI (Qua) · Orgulho Nerd: curadoria técnica ─────────
   27: {
     camp:'nerd', tag:'tag-nerd', campLabel:'Orgulho Nerd',
     campBadgeStyle:'background:#EDE5FF;color:#5400D9',
     title:'Os melhores celulares para nerds de verdade',
-    diaNome:'Ter, 27 de maio',
+    diaNome:'Qua, 27 de maio',
     platforms:['IG','FB'],
-    briefing:'Curadoria de produtos com framing nerd. Linguagem técnica mas acessível. Segmentar por tipo de uso: gamer, criador de conteúdo, dev. Carrossel com specs honestos.',
+    briefing:'Curadoria de produtos com framing nerd. Linguagem técnica mas acessível. Segmentar por tipo de uso: gamer, criador de conteúdo, dev. Carrossel com specs honestos. Inspiração Swappie: comparativo lado a lado e Myth-Busting.',
     legenda:`Você é do tipo que lê a ficha técnica antes de comprar. A gente respeita. 🔬
 
 Por isso fizemos essa curadoria sem enrolação: os melhores seminovos da Trocafy pra cada tipo de nerd.
@@ -997,35 +718,15 @@ Arrasta e encontra o seu. Com specs reais, preço justo e zero mimimi.`,
     layout:'Slide 1: "O celular certo pra cada nerd" em Inter ExtraLight sobre fundo roxo. Slides 2–4: perfil por slide — ícone simples, 3 specs em Inter Light, modelo sugerido com preço em rosa.',
     specs:['Feed 1:1','1080×1080px','Inter para specs — condensed ou regular']
   },
-  28: {
-    camp:'sazonal', tag:'tag-sazonal', campLabel:'Data Sazonal',
-    campBadgeStyle:'background:#FEF3C7;color:#B45309',
-    title:'Feriado prolongado — aproveite para renovar',
-    diaNome:'Qua, 28 de maio', diaNomeSpecial:'🙏 Corpus Christi',
-    platforms:['IG','FB'],
-    briefing:'Post leve de feriado. Corpus Christi cria fim de semana prolongado — pessoas navegam mais nas redes. Tom relaxado, sem venda forçada. Humanizar a marca.',
-    legenda:`Feriado prolongado = mais tempo pra fazer o que você adiou. 😌
 
-Tipo... trocar de celular.
-
-Navega com calma, sem pressão, e descobre o aparelho certo pra você. Na Trocafy a gente entrega rápido — até quando você decide na quinta-feira.
-
-Bom feriado! 🌿`,
-    hashtags:'#CorpusChristi #FeriadoLongo #Trocafy #CelularSeminovo #AproveiteOFeriado',
-    stories:'Stories casual sem CTA de venda. "O que você vai fazer no feriado prolongado?" — humanizar a marca.',
-    paleta:[{hex:'#FFFFFF',nome:'Branco'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#00B37E',nome:'Verde natureza'},{hex:'#FF4075',nome:'Rosa acento'}],
-    paletaNote:'Tom mais suave e leve para o feriado. Fundo branco com elementos coloridos da marca.',
-    formato:'Imagem estática simples',
-    layout:'Fundo branco. Forma retangular assimétrica roxa com celular flutuando. Texto em Inter Light colorido em rosa. Sem elementos de urgência. Logo roxo.',
-    specs:['Feed 1:1','1080×1080px','Tom leve — sem urgência']
-  },
-  30: {
+  // ─── 29 MAI (Sex) · Imbatível #4 ────────────────────────────
+  29: {
     camp:'imbativel', tag:'tag-imbativel', campLabel:'Imbatível da Semana',
     campBadgeStyle:'background:#DFFAF2;color:#00B37E',
     title:'Imbatível #4 — Encerramento de Maio',
-    diaNome:'Sex, 30 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
+    diaNome:'Sex, 29 de maio', diaNomeSpecial:'🏆 Imbatível da Semana',
     platforms:['IG','FB'],
-    briefing:'Último Imbatível do mês. Retrospectiva dos 4 imbatíveis + grand finale. Maior urgência que os anteriores — "encerrando maio com chave de ouro".',
+    briefing:'Último Imbatível do mês. Retrospectiva dos 4 imbatíveis + grand finale. Maior urgência que os anteriores — "encerrando maio com chave de ouro". Antecipar teaser de junho.',
     legenda:`Último Imbatível de maio. E a gente guardou esse pra fechar com chave de ouro. 🗝️
 
 4 semanas, 4 celulares absurdos. Quem aproveitou, aproveitou.
@@ -1042,16 +743,72 @@ Link na bio. Corre. ⚡🟢`,
     formato:'Carrossel (2 slides)',
     layout:'Slide 1: colagem 2×2 dos 4 Imbatíveis do mês sobre fundo azul escuro Trocafy. Slide 2: produto final com preço enorme em Inter Bold, badge "Imbatível Final de Maio" em dourado.',
     specs:['Feed 1:1','1080×1080px','Badge dourado diferenciado']
+  },
+
+  // ─── 30 MAI (Sáb) · Marca — Prova Social (UGC) ──────────────
+  30: {
+    camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
+    campBadgeStyle:'background:#E0ECFF;color:#1A4494',
+    title:'Quem comprou, aprovou. Veja os relatos reais',
+    diaNome:'Sáb, 30 de maio',
+    platforms:['IG','FB'],
+    briefing:'Social Proof — estratégia do benchmark: print de comentário real do Instagram/Reclame Aqui sobreposto a vídeo ou imagem. Validação externa é mais forte que a promessa da marca. Inspirado no modelo Swappie: "eu tinha medo de comprar, mas...". UGC é o formato de maior credibilidade.',
+    legenda:`Nada fala mais alto do que quem já comprou. 🥹
+
+"Eu tinha medo de comprar seminovo, mas chegou perfeito — parece novo. E o suporte respondeu em 2 horas." — Ana, SP
+
+"Terceiro celular que compro na Trocafy. Nunca tive problema nenhum." — Rafael, RJ
+
+"Presenteei minha mãe e ela adorou. Não acreditou que era seminovo." — Lucas, MG
+
+Qual será a história que você vai contar? 💌
+
+Conta nos comentários: você já comprou na Trocafy? Como foi?`,
+    hashtags:'#Trocafy #DepoimentoReal #CelularSeminovo #ClienteAprovado #CompraSegura #QuemComprouAprovouUGC',
+    stories:'Repostar Stories de clientes que marcaram a Trocafy. Criar destaque "Aprovado Trocafy" no perfil.',
+    paleta:[{hex:'#002661',nome:'Azul escuro Trocafy'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#FF4075',nome:'Rosa detalhe'},{hex:'#FFFFFF',nome:'Branco'}],
+    paletaNote:'Tom sério e confiável. Fotos reais de clientes têm prioridade. Usar forma retangular Trocafy para enquadrar depoimentos.',
+    formato:'Carrossel de depoimentos (3–5 slides)',
+    layout:'Print estilizado de comentário real em destaque sobre fundo azul escuro. Cada slide: depoimento + foto/avatar do cliente dentro da forma retangular assimétrica Trocafy. Último slide: CTA.',
+    specs:['Feed 1:1','Mín. 3 depoimentos','Pedir autorização dos clientes para uso']
+  },
+
+  // ─── 31 MAI (Dom) · Marca — Sustentabilidade ────────────────
+  31: {
+    camp:'marca', tag:'tag-marca', campLabel:'Conteúdo de Marca',
+    campBadgeStyle:'background:#E0ECFF;color:#1A4494',
+    title:'Menos lixo eletrônico, mais tecnologia no seu bolso',
+    diaNome:'Dom, 31 de maio',
+    platforms:['IG','FB'],
+    briefing:'Encerramento de maio com post institucional de branding e sustentabilidade. Inspirado no posicionamento Back Market ("Let\'s End Fast Tech") e no criativo "Menos lixo eletrônico, mais tecnologia no seu bolso". Posicionar a Trocafy como escolha consciente — ESG como diferencial de identidade, não só de preço.',
+    legenda:`Cada celular seminovo que a gente vende é um aparelho a menos no lixo eletrônico. 🌱
+
+Isso não é só economia. É uma escolha de como você quer consumir tecnologia.
+
+Escolha consciente. Escolha inteligente.
+
+Na Trocafy, a gente acredita que o futuro da tecnologia não é sempre comprar novo — é usar bem o que já existe, com qualidade e responsabilidade.
+
+Obrigado por fazer parte disso. 💚`,
+    hashtags:'#EconomiaCircular #Trocafy #CelularSeminovo #SustentabilidadeDigital #MenosLixoEletronico #EscolhaConsciente #SmartNotNew',
+    stories:'Stories institucional com dado de impacto: "X toneladas de lixo eletrônico evitadas em 2025".',
+    paleta:[{hex:'#00B37E',nome:'Verde natureza'},{hex:'#DFFAF2',nome:'Verde claro'},{hex:'#5400D9',nome:'Roxo Trocafy'},{hex:'#002661',nome:'Azul escuro'}],
+    paletaNote:'Verde como cor protagonista — sustentabilidade. Referência visual direta ao criativo com celular sobre folha verde.',
+    formato:'Imagem estática (editorial/lifestyle)',
+    layout:'Foto editorial: celular sobre folha verde com luz natural. Texto "Menos lixo eletrônico, mais tecnologia no seu bolso" em Inter Light branco/roxo. Logo Trocafy + tagline "Escolha consciente, escolha inteligente."',
+    specs:['Feed 4:5','1080×1350px','Estética editorial — não comercial']
   }
 };
 
+// ─── FERIADOS CORRETOS PARA MAIO 2026 ───────────────────────
 const FERIADOS = {
-  1:'Dia do Trabalhador', 4:'Star Wars Day',
-  8:'Dia do Marketing', 11:'Dia das Mães',
-  25:'Orgulho Nerd', 30:'Corpus Christi'
+  1: 'Dia do Trabalhador',
+  4: 'Star Wars Day',
+  10: 'Dia das Mães',
+  25: 'Dia do Orgulho Nerd'
 };
 
-let activeFilters = new Set(['maes','nerd','imbativel','sazonal','marca']);
+let activeFilters = new Set(['maes','nerd','imbativel','sazonal','marca','tradein']);
 
 function toggleFilter(f, el) {
   if (activeFilters.has(f)) { activeFilters.delete(f); el.classList.add('inactive'); }
@@ -1059,17 +816,15 @@ function toggleFilter(f, el) {
   renderCal();
 }
 
-function getCamp(d) {
-  if (d >= 1 && d <= 11) return 'maes';
-  if (d >= 11) return 'nerd';
-  return null;
-}
-
 function renderCal() {
   const grid = document.getElementById('calGrid');
   grid.innerHTML = '';
-  const startDay = 4;
 
+  // Maio 2026 começa na SEXTA-FEIRA
+  // Dom=0, Seg=1, Ter=2, Qua=3, Qui=4, Sex=5, Sáb=6
+  const startDay = 5; // Sexta-feira
+
+  // Células vazias antes do dia 1
   for (let i = 0; i < startDay; i++) {
     const e = document.createElement('div');
     e.className = 'day empty';
@@ -1080,15 +835,12 @@ function renderCal() {
     const dow = (startDay + d - 1) % 7;
     const isWeekend = dow === 0 || dow === 6;
     const post = POSTS[d];
-    const camp = getCamp(d);
     const showPost = post && activeFilters.has(post.camp);
 
     let cls = 'day';
     if (isWeekend) cls += ' weekend';
     if (showPost) {
-      cls += ' clickable';
-      if (camp === 'maes') cls += ' camp-maes';
-      else if (camp === 'nerd') cls += ' camp-nerd';
+      cls += ' clickable camp-' + post.camp;
     }
 
     const cell = document.createElement('div');
@@ -1109,7 +861,7 @@ function renderCal() {
     if (showPost) {
       const tag = document.createElement('div');
       tag.className = 'day-tag ' + post.tag;
-      const labels = { maes:'Mães', nerd:'Nerd', imbativel:'Imbatível', sazonal:'Sazonal', marca:'Marca' };
+      const labels = { maes:'Mães', nerd:'Nerd', imbativel:'Imbatível', sazonal:'Sazonal', marca:'Marca', tradein:'Trade-in' };
       tag.textContent = labels[post.camp];
       cell.appendChild(tag);
 
